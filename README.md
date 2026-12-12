@@ -8,7 +8,7 @@
 
 [![Profile Views](https://komarev.com/ghpvc/?username=engkamal2003&label=Profile+views&color=0e75b6&style=flat)](https://github.com/engkamal2003)
 [![Twitter Follow](https://img.shields.io/twitter/follow/kamal_reesh?logo=twitter&style=flat&color=0e75b6)](https://twitter.com/kamal_reesh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0e75b6?style=flat&logo=linkedin)](https://linkedin.com/in/kamal-abu-al-reesh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0e75b6?style=flat&logo=linkedin)](https://linkedin.com/in/kamal-abu-al-reesh-97531b234)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 I'm a passionate **back-end developer** specializing in **ASP.NET Core** (MVC & API), focused on building clean, scalable, and maintainable applications.
 
-- 🔭 Currently working on **[SurveyBasket](https://github.com/engkamal2003)**
+- 🔭 Currently building a **gold-shop POS SaaS** on Cloudflare Workers with AI features
 - 🌱 Currently learning **AWS** cloud services
 - 👯 Looking to collaborate with **any motivated team**
 - 🤝 Open to work — **actively looking for opportunities**
@@ -81,7 +81,7 @@ I'm a passionate **back-end developer** specializing in **ASP.NET Core** (MVC & 
 <div align="center">
 
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/kamal_reesh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kamal-abu-al-reesh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kamal-abu-al-reesh-97531b234)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/kamal-ali-al-reesh)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kamalabureesh)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kamalabualreesh221@gmail.com)
