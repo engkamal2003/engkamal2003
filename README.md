@@ -1,97 +1,68 @@
-[README.md](https://github.com/user-attachments/files/27596808/README.md)
-<div align="center">
+<p align="center">
+  <a href="https://kamal-software.kamalabualreesh221.workers.dev/en/">
+    <img src="assets/banner.svg" width="100%" alt="Kamal Abu Al-Reesh, Back-end Developer: C#, ASP.NET Core, SQL Server">
+  </a>
+</p>
 
-# Kamal Abu Al-Reesh
-### Back-end Developer · Palestine 🇵🇸
+<p align="center">
+  <a href="https://kamal-software.kamalabualreesh221.workers.dev/en/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://drive.google.com/file/d/168rTxcNaMcBwtvPbDVk_c2RxShz0QKXv/view?usp=sharing"><b>Résumé</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/kamal-abu-al-reesh-97531b234"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:kamalabualreesh221@gmail.com"><b>Email</b></a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0E75B6&center=true&vCenter=true&width=435&lines=ASP.NET+Core+Developer;Clean+Architecture+Enthusiast;Always+learning+new+things)](https://git.io/typing-svg)
+I'm a Palestinian 🇵🇸 back-end developer in Cairo. I build the systems businesses run on: point of sale, accounting, clinics and team tools. My main stack is **ASP.NET Core, EF Core and SQL Server**, and I ship on **Cloudflare Workers** too.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=engkamal2003&label=Profile+views&color=0e75b6&style=flat)](https://github.com/engkamal2003)
-[![Twitter Follow](https://img.shields.io/twitter/follow/kamal_reesh?logo=twitter&style=flat&color=0e75b6)](https://twitter.com/kamal_reesh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0e75b6?style=flat&logo=linkedin)](https://linkedin.com/in/kamal-abu-al-reesh-97531b234)
+**I'm open to back-end roles.** The fastest way to reach me is [email](mailto:kamalabualreesh221@gmail.com).
 
-</div>
+## Gold Shop System
 
----
+A point-of-sale SaaS used every day in real gold shops. It covers sales and buying, stock by piece and by gram, the cash safe, workshops and reports.
 
-## 👨‍💻 About Me
+<p align="center">
+  <img src="assets/gold-home.webp" width="49%" alt="Gold Shop System home screen: live gold price, today's sales and hourly chart (demo data)">
+  <img src="assets/gold-sale.webp" width="49%" alt="Gold Shop System sales invoice: barcode entry, item weights and payment methods (demo data)">
+</p>
 
-I'm a passionate **back-end developer** specializing in **ASP.NET Core** (MVC & API), focused on building clean, scalable, and maintainable applications.
+- **Keeps selling offline.** Invoices sync when the connection returns.
+- **One database per shop**, with nightly backups.
+- **172 automated tests** run before every update.
+- **AI inside the workflow:** reads the amount from a transfer screenshot and answers spoken questions about the business.
 
-- 🔭 Currently building a **gold-shop POS SaaS** on Cloudflare Workers with AI features
-- 🌱 Currently learning **AWS** cloud services
-- 👯 Looking to collaborate with **any motivated team**
-- 🤝 Open to work — **actively looking for opportunities**
-- 💬 Ask me about **ASP.NET MVC, ASP.NET Core API, C#, SQL Server**
-- ⚡ Fun fact: **I get things done fast — and I mean it**
+`Cloudflare Workers` `Durable Objects` `SQLite` `PWA` `Workers AI` &nbsp;→&nbsp; **[See it at work](https://kamal-software.kamalabualreesh221.workers.dev/en/#demo)**
 
-📄 **[View my Resume](https://drive.google.com/file/d/168rTxcNaMcBwtvPbDVk_c2RxShz0QKXv/view?usp=sharing)** &nbsp;|&nbsp; 📫 **kamalabualreesh221@gmail.com**
+## Selected projects
 
----
+| Project | What it does | Highlights |
+|:--|:--|:--|
+| **[ClinicHub](https://github.com/engkamal2003/ClinicHub)**<br><sub>ASP.NET Core 7, EF Core, SQL Server, Angular 17</sub> | Clinic management: patients, appointments, prescriptions, invoices | 30 REST endpoints, JWT with refresh tokens, access for four roles, KPI dashboard |
+| **[Bug Tracking System](https://github.com/engkamal2003/BugTrackingSystem)**<br><sub>ASP.NET Web API 2, EF6, SQL Server</sub> | API that follows bugs from report to retest | 25 endpoints, role permissions you can change at runtime, full status history per bug |
+| **[Survey Basket](https://github.com/engkamal2003/Survey-Basket)**<br><sub>ASP.NET Core 7, Identity, EF Core, Mapster</sub> | API for creating and publishing polls | Result pattern instead of exceptions, FluentValidation, refresh-token rotation |
+| **[Fund & Convoy Accounting](https://github.com/engkamal2003/Foundation-project)**<br><sub>TypeScript, Hono, Cloudflare D1</sub> | Donations, expenses, aid convoys and warehouse stock, built for two charities | Activity log, backups, versioned database migrations |
 
-## 🛠️ Tech Stack
+## Tech stack
 
-**Core:**
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,angular,workers,docker,mysql,sqlite,azure,git,postman&perline=12" alt="C#, .NET, TypeScript, JavaScript, Angular, Cloudflare Workers, Docker, MySQL, SQLite, Azure, Git, Postman">
+</p>
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+| Area | Tools |
+|:--|:--|
+| **Back end** | C#, ASP.NET Core (Web API, MVC), EF Core, ASP.NET Core Identity, JWT, FluentValidation |
+| **Data** | SQL Server, MySQL, SQLite / Cloudflare D1 |
+| **Cloud and tools** | Cloudflare Workers, Azure, Docker, Git, Postman |
+| **Front end** | Angular, TypeScript, JavaScript, Bootstrap |
+| **Learning now** | AWS |
 
-**Databases:**
+## Research
 
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Cloud & DevOps:**
-
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-**Web & Tools:**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=engkamal2003&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=engkamal2003&layout=compact&langs_count=8&theme=tokyonight"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=engkamal2003&theme=tokyonight)](https://git.io/streak-stats)
-
-</div>
+First author of a peer-reviewed paper on predicting smoke with neural networks (IJEAIS, Vol. 7, Issue 9, 2023).
 
 ---
 
-## 🤝 Connect with Me
-
-<div align="center">
-
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/kamal_reesh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kamal-abu-al-reesh-97531b234)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/kamal-ali-al-reesh)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kamalabureesh)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kamalabualreesh221@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-*"Code is like humor. When you have to explain it, it's bad." — Cory House*
-
-</div>
+<p align="center">
+  Have a role or a project in mind? <a href="mailto:kamalabualreesh221@gmail.com"><b>Write to me</b></a>.<br>
+  <a href="https://x.com/kamal_reesh">X</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/kamalabureesh/">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://www.facebook.com/kamal-ali-al-reesh">Facebook</a>
+</p>
