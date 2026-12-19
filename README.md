@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://kamal-software.kamalabualreesh221.workers.dev/en/"><b>Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://drive.google.com/file/d/168rTxcNaMcBwtvPbDVk_c2RxShz0QKXv/view?usp=sharing"><b>Résumé</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/kamal-abu-al-reesh-97531b234"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/kamal-abu-al-reesh/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:kamalabualreesh221@gmail.com"><b>Email</b></a>
 </p>
 
