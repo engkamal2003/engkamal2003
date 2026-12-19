@@ -38,7 +38,7 @@ A point-of-sale SaaS used every day in real gold shops. It covers sales and buyi
 | **[ClinicHub](https://github.com/engkamal2003/ClinicHub)**<br><sub>ASP.NET Core 7, EF Core, SQL Server, Angular 17</sub> | Clinic management: patients, appointments, prescriptions, invoices | 30 REST endpoints, JWT with refresh tokens, access for four roles, KPI dashboard |
 | **[Bug Tracking System](https://github.com/engkamal2003/BugTrackingSystem)**<br><sub>ASP.NET Web API 2, EF6, SQL Server</sub> | API that follows bugs from report to retest | 25 endpoints, role permissions you can change at runtime, full status history per bug |
 | **[Survey Basket](https://github.com/engkamal2003/Survey-Basket)**<br><sub>ASP.NET Core 7, Identity, EF Core, Mapster</sub> | API for creating and publishing polls | Result pattern instead of exceptions, FluentValidation, refresh-token rotation |
-| **[Fund & Convoy Accounting](https://github.com/engkamal2003/Foundation-project)**<br><sub>TypeScript, Hono, Cloudflare D1</sub> | Donations, expenses, aid convoys and warehouse stock, built for two charities | Activity log, backups, versioned database migrations |
+| **[Fund & Convoy Accounting](https://github.com/engkamal2003/Foundation-project)**<br><sub>Delivered: ASP.NET Core, SQL Server<br>This repo: TypeScript, Hono, Cloudflare D1</sub> | Donations, expenses, aid convoys and warehouse stock, built for two charities. The system I delivered runs on ASP.NET Core and SQL Server; this repo is a later rebuild on Cloudflare | Activity log, backups, versioned database migrations |
 
 ## Tech stack
 
